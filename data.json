@@ -1,0 +1,348 @@
+[
+  {
+    "nome": "JavaScript",
+    "descriçao": "O js e uma lingagem da Web",
+    "ano": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descriçao": "O Python e uma lingagem da ciencia de dados",
+    "ano": "1991",
+    "link": "https://docs.python.org/pt-br/3.14/"
+  },
+  {
+    "nome": "Java",
+    "descriçao": "Java é uma linguagem de programação orientada a objetos, popular para aplicações corporativas e Android.",
+    "ano": "1995",
+    "link": "https://www.java.com/pt-BR/"
+  },
+  {
+    "nome": "C#",
+    "descriçao": "C# (C Sharp) é uma linguagem moderna desenvolvida pela Microsoft, usada para criar aplicações web e jogos com Unity.",
+    "ano": "2000",
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "PHP",
+    "descriçao": "PHP é uma linguagem de script do lado do servidor amplamente utilizada para desenvolvimento web, base de sistemas como WordPress.",
+    "ano": "1995",
+    "link": "https://www.php.net/"
+  },
+  {
+    "nome": "TypeScript",
+    "descriçao": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática, melhorando a escalabilidade de grandes projetos.",
+    "ano": "2012",
+    "link": "https://www.typescriptlang.org/"
+  },
+  {
+    "nome": "Go",
+    "descriçao": "Go (ou Golang) é uma linguagem de programação compilada criada pelo Google, focada em simplicidade e eficiência.",
+    "ano": "2009",
+    "link": "https://go.dev/"
+  },
+  {
+    "nome": "Rust",
+    "descriçao": "Rust é uma linguagem de programação de sistemas que se concentra em segurança, velocidade e concorrência.",
+    "ano": "2010",
+    "link": "https://www.rust-lang.org/pt-BR"
+  },
+  {
+    "nome": "Kotlin",
+    "descriçao": "Kotlin é uma linguagem de programação moderna para a JVM e é a linguagem oficial para o desenvolvimento Android.",
+    "ano": "2011",
+    "link": "https://kotlinlang.org/"
+  },
+  {
+    "nome": "Swift",
+    "descriçao": "Swift é uma linguagem poderosa e intuitiva criada pela Apple para desenvolver apps para iOS, Mac, Apple TV e Apple Watch.",
+    "ano": "2014",
+    "link": "https://developer.apple.com/swift/"
+  },
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript para construir interfaces de usuário baseadas em componentes declarativos.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "meta"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de execução JavaScript assíncrono e orientado a eventos construído no motor V8 do Chrome.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "ambiente de execução",
+      "backend",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados NoSQL orientado a documentos de código aberto, projetado para escalabilidade e desenvolvimento ágil.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma para desenvolver, enviar e executar aplicações dentro de contêineres isolados.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "virtualização",
+      "contêineres",
+      "devops",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Um sistema de orquestração de contêineres de código aberto para automatizar a implantação, dimensionamento e gerenciamento de aplicações.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um poderoso sistema de banco de dados relacional de código aberto com foco em extensibilidade e conformidade SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para a construção de interfaces de usuário reativas, conhecido por sua facilidade de aprendizado.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Um framework de desenvolvimento front-end mantido pelo Google para a criação de grandes aplicações de página única (SPA).",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "google",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Um framework web de alto nível que incentiva o desenvolvimento rápido e design limpo e pragmático (usando Python).",
+    "data_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "web"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Um framework que simplifica a criação de aplicações Spring independentes e de nível de produção (usando Java/Kotlin).",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microserviços"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um armazenamento de estrutura de dados em memória, usado como cache, banco de dados e message broker.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "nosql",
+      "memória"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Uma ferramenta de Infrastructure as Code (IaC) para provisionar e gerenciar recursos de nuvem de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "AWS",
+    "descricao": "Amazon Web Services, a plataforma de computação em nuvem mais abrangente e amplamente adotada do mundo.",
+    "data_criacao": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "cloud",
+      "infraestrutura",
+      "plataforma"
+    ]
+  },
+  {
+    "nome": "Azure",
+    "descricao": "Um conjunto de serviços de computação em nuvem da Microsoft para construir, implantar e gerenciar aplicações e serviços.",
+    "data_criacao": "2010",
+    "link": "https://azure.microsoft.com/",
+    "tags": [
+      "cloud",
+      "infraestrutura",
+      "microsoft"
+    ]
+  },
+  {
+    "nome": "GCP",
+    "descricao": "Google Cloud Platform, um conjunto de serviços de computação em nuvem que roda na mesma infraestrutura que o Google usa internamente.",
+    "data_criacao": "2008",
+    "link": "https://cloud.google.com/",
+    "tags": [
+      "cloud",
+      "infraestrutura",
+      "google"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Um sistema de controle de versão distribuído, projetado para lidar com tudo, desde projetos pequenos a muito grandes.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "Kafka",
+    "descricao": "Uma plataforma de streaming de eventos distribuída de código aberto, usada para construir pipelines de dados em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "message broker",
+      "streaming",
+      "big data"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Um framework CSS utility-first que permite construir designs rapidamente, aplicando classes diretamente no markup.",
+    "data_criacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "framework",
+      "css",
+      "frontend",
+      "design"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Uma linguagem de consulta de dados para APIs e um runtime para atender a essas consultas com seus dados existentes.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "linguagem de consulta",
+      "api",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "Elixir",
+    "descricao": "Uma linguagem de programação funcional e distribuída, construída na máquina virtual Erlang (BEAM), focada em alta concorrência.",
+    "data_criacao": "2012",
+    "link": "https://elixir-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "funcional",
+      "backend",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Um servidor de automação de código aberto para facilitar a integração contínua e a entrega contínua (CI/CD).",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Sass",
+    "descricao": "Um pré-processador de CSS que adiciona recursos como variáveis, aninhamento, mixins e funções ao CSS puro.",
+    "data_criacao": "2006",
+    "link": "https://sass-lang.com/",
+    "tags": [
+      "pré-processador",
+      "css",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Elasticsearch",
+    "descricao": "Um motor de busca e análise distribuído, RESTful, baseado em Lucene, capaz de lidar com grandes volumes de dados.",
+    "data_criacao": "2010",
+    "link": "https://www.elastic.co/",
+    "tags": [
+      "banco de dados",
+      "busca",
+      "análise",
+      "nosql"
+    ]
+  },
+  {
+    "nome": "Vercel",
+    "descricao": "Uma plataforma de desenvolvimento e implantação baseada em nuvem, otimizada para frontend frameworks modernos (Next.js, React).",
+    "data_criacao": "2015",
+    "link": "https://vercel.com/",
+    "tags": [
+      "plataforma",
+      "serverless",
+      "frontend",
+      "cloud"
+    ]
+  },
+  {
+    "nome": "Metodologia Scrum",
+    "descricao": "Uma estrutura de trabalho ágil para gerenciar projetos, focada na entrega incremental e colaboração contínua.",
+    "data_criacao": "1995",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "gestão de projetos",
+      "agile"
+    ]
+  }
+]

@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* Importa a fonte Quicksand do Google Fonts */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #00E0FF; /* Ciano elétrico para um toque futurista */
+    --secondary-color: #E0E0E0; /* Texto principal mais claro */
+    --tertiary-color: #A0A0A0; /* Texto secundário/placeholder */
+    --bg-color: #121218; /* Fundo principal ainda mais escuro */
+    --card-bg: #1C1C24; /* Fundo dos cards */
+    --shadow-light: rgba(255, 255, 255, 0.03); /* Sombra clara mais sutil */
+    --shadow-dark: rgba(0, 0, 0, 0.6); /* Sombra escura mais pronunciada */
+    --glow-color: rgba(0, 224, 255, 0.6); /* Cor para efeitos de brilho */
+}
+
+body {
+    background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-attachment: fixed; /* Adiciona um overlay escuro para integrar a imagem de fundo */
+    background-color: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: "Quicksand", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    z-index: 10; /* Fundo mais escuro e semi-transparente */
+    gap: 2rem;
+    background: rgba(26, 29, 36, 0.7); /* Fundo semi-transparente */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(18, 18, 24, 0.8);
+    backdrop-filter: blur(15px); /* Aumenta o blur */
+    border-bottom: 1px solid rgba(0, 224, 255, 0.2); /* Borda com cor primária sutil */
+    box-shadow: 0 2px 10px rgba(0, 224, 255, 0.1); /* Sombra sutil com brilho */
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--primary-color);
+    color: var(--primary-color); /* Efeito de brilho no título */
+    text-shadow: 0 0 8px var(--primary-color);
+}
+
+/* Renomeado de 'header div' para ser mais específico e evitar conflitos */
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Espaçamento entre o input e o botão */
+}
+
+div input {
+    padding: 0.8rem 1.2rem;
+    border-radius: 50px;
+    border: 1px solid transparent;
+    background-color: var(--card-bg);
+    font-family: inherit;
+    font-family: inherit; /* Borda sutil com cor primária */
+    border: 1px solid rgba(0, 224, 255, 0.3);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 30rem;
+    color: var(--secondary-color);
+    box-shadow: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light);
+    color: var(--secondary-color); /* Adiciona brilho sutil */
+    box-shadow: inset 2px 2px 5px var(--shadow-dark), inset -2px -2px 5px var(--shadow-light), 0 0 5px rgba(0, 224, 255, 0.2);
+}
+
+div input::placeholder {
+    font-weight: 400;
+    color: var(--tertiary-color);
+}
+
+div input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light), 0 0 0 2px var(--primary-color);
+    border-color: var(--primary-color); /* Brilho mais intenso no foco */
+    box-shadow: inset 2px 2px 5px var(--shadow-dark), inset -2px -2px 5px var(--shadow-light), 0 0 15px var(--primary-color);
+}
+
+#botao-busca {
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    background-color: var(--primary-color);
+    color: #fff;
+    box-shadow: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+    background-color: var(--primary-color); /* Texto escuro no botão brilhante */
+    color: var(--bg-color); /* Efeito de brilho */
+    box-shadow: 0 0 10px var(--primary-color), 0 0 20px rgba(0, 224, 255, 0.4);
+}
+
+#botao-busca:hover {
+    transform: translateY(-2px);
+    box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+    transform: translateY(-3px) scale(1.02); /* Mais destaque no hover */
+    box-shadow: 0 0 15px var(--primary-color), 0 0 30px rgba(0, 224, 255, 0.6); /* Brilho mais intenso */
+}
+
+#botao-busca:active {
+    transform: translateY(1px);
+    box-shadow: 2px 2px 4px var(--shadow-dark), -2px -2px 4px var(--shadow-light);
+    transform: translateY(0px); /* Ajusta o active para não "sumir" */
+    box-shadow: 0 0 5px var(--primary-color), 0 0 10px rgba(0, 224, 255, 0.3);
+}
+
+main {
+    flex-grow: 1; /* ESSENCIAL: Faz o main crescer e empurrar o footer para baixo */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    width: 100%;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+article {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    border-radius: 0.75rem; /* Levemente menos arredondado */
+    padding: 2rem;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 224, 255, 0.1); /* Borda sutil */
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+    box-shadow: 0 0 10px rgba(0, 224, 255, 0.1), 5px 5px 10px var(--shadow-dark); /* Brilho sutil e sombra */
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+article:hover {
+    transform: translateY(-10px);
+    box-shadow: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+    transform: translateY(-12px) scale(1.01); /* Mais destaque no hover */
+    box-shadow: 0 0 20px var(--primary-color), 0 0 30px rgba(0, 224, 255, 0.4); /* Brilho mais intenso no hover */
+}
+
+article h2 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    color: var(--primary-color); /* Brilho no título do card */
+    text-shadow: 0 0 5px var(--primary-color);
+}
+
+article p {
+    margin: 0.5rem 0;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    flex-grow: 1; /* ESSENCIAL: Alinha os botões "Saiba mais" na base dos cards */
+    flex-grow: 1; /* ESSENCIAL: Alinha os botões "Saiba mais" na base dos cards */ /* Cor do texto principal */
+}
+
+article p strong {
+    color: var(--tertiary-color);
+    font-weight: 500;
+}
+
+article a {
+    color: var(--primary-color);
+    text-decoration: none;
+    text-decoration: none; /* Brilho sutil no link */
+    font-weight: 600;
+    margin-top: 1.5rem; 
+    
+    align-self:"self-start"; /* Alinha o link à esquerda */
+    margin-top: 1.5rem;
+    align-self: flex-start; /* Alinha o link à esquerda */
+    text-shadow: 0 0 3px var(--primary-color);
+
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    width: 100%;
+    color: var(--tertiary-color);
+    background-color: var(--bg-color);
+    background-color: var(--bg-color); /* Borda com cor primária sutil */
+    padding: 1.5rem 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+    margin-top: auto; /* ESSENCIAL: Garante que o footer fique no final */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha em telas menores */
+    gap: 1rem;
+}
+
+.footer-contact {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-links a {
+    color: var(--secondary-color);
+    color: var(--tertiary-color); /* Cor inicial mais discreta */
+    text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+    font-size: 1.8rem;
+
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px) scale(1.1);
+    text-shadow: 0 0 8px var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem 1rem; /* Ajusta padding */
+        gap: 1.5rem;
+    }
+
+    .search-form input {
+        width: 100%;
+    }
+
+    main {
+        padding: 2rem 1rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .search-form {
+        width: 100%;
+        flex-direction: column;
+    }
+    #botao-busca {
+        width: 100%; /* Botão ocupa largura total em telas pequenas */
+    }
+}
+}
